@@ -1,2 +1,2 @@
 *~
-*.gitignore
+.emacs.d/eshell/
