@@ -8,18 +8,19 @@
  ("/home/" . "sleeping/")
  ("/" . "home/")
  ("/home/sleeping/.emacs.d/" . "elpa/")
- ("/home/sleeping/" . "DOTFILES/")
+ ("/home/sleeping/" . "gitstuff/")
  ("/home/sleeping/gitstuff/Calculator/src/main/java/com/houarizegai/" . "calculator/")
  ("/home/sleeping/gitstuff/Calculator/src/main/java/com/" . "houarizegai/")
  ("/home/sleeping/gitstuff/Calculator/src/main/java/" . "com/")
  ("/home/sleeping/gitstuff/Calculator/src/main/" . "java/")
  ("/home/sleeping/gitstuff/Calculator/src/" . "main/")
  ("/home/sleeping/gitstuff/Calculator/" . "src/")
- ("/home/sleeping/gitstuff/" . "Calculator/")
+ ("/home/sleeping/gitstuff/" . "dotfiles/")
 )
 
 ;; ----- ido-work-directory-list -----
 (
+ "/home/sleeping/gitstuff/dotfiles/"
  "/home/sleeping/"
  "/home/sleeping/DOTFILES/"
  "/home/sleeping/code/"
@@ -31,6 +32,7 @@
 
 ;; ----- ido-work-file-list -----
 (
+ "Readme.md"
  ".emacs"
  "Test.java"
  "weill.xml"
@@ -40,16 +42,19 @@
  "Trading_in_the_Zone_Master_the_Market_with_Confidence,_Mark_Douglas.epub"
  ".emacs.custom.el"
  "main.md"
- "main.c"
 )
 
 ;; ----- ido-dir-file-cache -----
 (
- ("/home/sleeping/" (27400 8185 386628 481000) ".var/" ".bash_profile" ".m2/" ".dotnet/" ".bash_history" "Screenshots/" ".cargo/" ".lesshst" ".pulse-cookie" "ii-original-dots-backup/" ".wget-hsts" "AndroidStudioProjects/" "Games/" ".oh-my-zsh/" ".zshrc" "savedatapath.txt" ".android-studio/" ".ascendara/" ".steampath" "../" ".vscode/" "Public/" "data/" "tmpanime/" ".copilot/" ".bashrc" "Android/" ".eclipse/" "go/" ".emacs.custom.el~" ".wine/" "Templates/" ".zcompdump-sleeping-5.9.2.zwc" "mods/" "News/" "code/" ".vscode-oss/" ".pki/" ".gitconfig" ".vscode-oss-shared/" ".shell.pre-oh-my-zsh" ".emacs" "#.newsrc-dribble#" ".viminfo" "Documents/" ".gradle/" "Projects/" ".emacs~" ".config/" ".links/" ".bash_logout" "gitstuff/" ".android/" "Music/" "#.emac#" ".python_history" "Pictures/" ".vscode-shared/" "Videos/" ".cache/" "Emulated Games/" ".redhat/" ".zsh_history" ".java/" ".local/" "DOTFILES/" ".zcompdump-sleeping-5.9.2" ".gnupg/" "Desktop/" ".emacs.custom.el" ".steampid" ".steam/" "./" ".emacs.d/" "Downloads/" "steam-48190.log" "Season 6/" "Wallpapers/")
+ ("/home/sleeping/" (27401 20608 899599 402000) ".var/" ".ssh/" ".bash_profile" ".m2/" ".dotnet/" ".bash_history" "Screenshots/" ".cargo/" ".lesshst" ".pulse-cookie" "ii-original-dots-backup/" ".wget-hsts" "AndroidStudioProjects/" "Games/" ".oh-my-zsh/" ".zshrc" "savedatapath.txt" ".android-studio/" ".ascendara/" ".steampath" "../" ".vscode/" "Public/" "data/" "tmpanime/" ".copilot/" ".bashrc" "Android/" ".eclipse/" "go/" ".emacs.custom.el~" ".wine/" "Templates/" ".zcompdump-sleeping-5.9.2.zwc" "mods/" "News/" "code/" ".vscode-oss/" ".pki/" ".gitconfig" ".vscode-oss-shared/" ".shell.pre-oh-my-zsh" ".emacs" "#.newsrc-dribble#" ".viminfo" "Documents/" ".gradle/" "Projects/" ".emacs~" ".config/" ".links/" ".bash_logout" "gitstuff/" ".android/" "Music/" "#.emac#" ".python_history" "Pictures/" ".vscode-shared/" "Videos/" ".cache/" "Emulated Games/" ".redhat/" ".zsh_history" ".java/" ".local/" ".zcompdump-sleeping-5.9.2" ".gnupg/" "Desktop/" ".emacs.custom.el" ".steampid" ".steam/" "./" ".emacs.d/" "Downloads/" "steam-48190.log" "Season 6/" "Wallpapers/")
+
+ ("/home/sleeping/code/" (27400 6357 346074 472000) "../" "learn/" "./")
+
+ ("/home/sleeping/gitstuff/dotfiles/" (27401 18178 23690 185000) ".git/" "../" ".emacs" ".emacs.custom.el" "./" ".emacs.d/")
+
+ ("/home/sleeping/gitstuff/" (27401 17719 638707 304000) "pikaur/" "dotfiles/" "../" "alpora/" "LeyzS-QsDock/" "dots-hyprland/" "./")
 
  ("/home/sleeping/DOTFILES/" (27400 8161 272007 102000) ".git/" "../" ".emacs" "README.md" "./")
-
- ("/home/sleeping/code/" (27400 1754 475246 371000) "../" "Test.java" "./")
 
  ("/home/sleeping/code/learn/" (27400 1525 786254 912000) ".classpath" "target/" ".settings/" ".project" "pom.xml" "../" "./" "src/")
 
@@ -84,8 +89,6 @@
  ("/home/sleeping/gitstuff/Calculator/src/" (27388 28145 547213 36000) "main/" "test/" "../" "./")
 
  ("/home/sleeping/gitstuff/Calculator/" (27388 28145 546672 720000) "screenshots/" "pom.xml" ".git/" "../" ".gitignore" "LICENSE" "README.md" "./" "src/")
-
- ("/home/sleeping/gitstuff/" (27388 28144 288142 356000) "pikaur/" "Calculator/" "../" "alpora/" "LeyzS-QsDock/" "dots-hyprland/" "./")
 )
 
 ;; ----- ido-unc-hosts-cache -----
