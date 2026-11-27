@@ -1,0 +1,32 @@
+
+;; ----- smex-history -----
+(
+ dired
+ list-packages
+ compile
+ refactor
+ eshell
+ elisp-enable-lexical-binding
+ doc-view-mode
+)
+
+;; ----- smex-data -----
+(
+ (list-packages . 8)
+ (compile . 22)
+ (eshell . 6)
+ (dired . 5)
+ (gnus . 1)
+ (butterfly . 4)
+ (doctor . 1)
+ (zone . 1)
+ (life . 1)
+ (animate-birthday-present . 1)
+ (refactor . 6)
+ (package-upgrade . 1)
+ (package-upgrade-all . 1)
+ (nov-mode . 1)
+ (markdown . 1)
+ (doc-view-mode . 2)
+ (elisp-enable-lexical-binding . 1)
+)

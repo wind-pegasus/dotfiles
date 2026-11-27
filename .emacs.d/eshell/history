@@ -1,0 +1,24 @@
+java Test.java 
+java Test.java 
+java Test.java 
+java Test.java 
+java Test.java 
+java Test.java 
+java Test.java 
+java Test.java 
+java Test.java 
+java Test.java 
+clear
+java Test.java 
+clear t
+java Test.java 
+java Test.java 
+clear t
+java Test.java 
+java Test.java 
+java Test.java 
+java Test.java 
+java Test.java 
+lspci -k cpu
+lspci | grep -i host
+lscpu
