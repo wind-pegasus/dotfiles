@@ -8,8 +8,8 @@
 (menu-bar-mode 0)
 (tool-bar-mode 0)
 (scroll-bar-mode 0)
-(ido-mode 1)
-(ido-everywhere 1)
+(ido-mode 1) ;;auto-complete stuff
+(ido-everywhere 1) ;;auto-complete stuff
 (global-display-line-numbers-mode) ;; Line Number
 (setq display-line-numbers-type 'relative) ;; Dynamic Line Number
 (load-theme 'gruber-darker t) ;; Theme
