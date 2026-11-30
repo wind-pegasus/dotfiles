@@ -11,7 +11,7 @@ mkdir -p "$REPO/scripts"
 [ -f "$HOME/.emacs" ] && cp "$HOME/.emacs" "$REPO/"
 [ -f "$HOME/.emacs.custom.el" ] && cp "$HOME/.emacs.custom.el" "$REPO/"
 [ -d "$EMACS_ELPA" ] && cp -ru "$EMACS_ELPA" "$REPO/.emacs.d/"
-[ -f "$HOME/scripts/github-dotfiles-sync.sh" ] && cp "$HOME/scripts/github-dotfiles-sync.sh" "$REPO/"
+[ -f "$HOME/scripts/github-dotfiles-sync.sh" ] && cp "$HOME/scripts/github-dotfiles-sync.sh" "$REPO/scripts/"
 
 cd "$REPO"
 
